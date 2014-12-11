@@ -1,4 +1,4 @@
-Restaurang geranós
+Restaurang Tranan
 
 Tranan är en grekisk Kolgrills bar i Huddinge. Deras utbud variar mellan olika traditionela grekiska rätter. De vill gärna locka till sig personer som vill pröva grekisk mat och kanske några greker som saknar sitt hemland.
 
