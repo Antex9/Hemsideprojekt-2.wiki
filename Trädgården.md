@@ -1,1 +1,1 @@
-Welcome to the Hemsideprojekt-2 wiki!
+Lol wut m8
