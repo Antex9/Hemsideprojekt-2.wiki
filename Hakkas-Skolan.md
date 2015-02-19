@@ -4,8 +4,8 @@
 
 >#### • [Om Skolan](#om_skolan)
 >#### • [Skolans Webb-baserade läge](#skolans_läge)
+>#### • [Kundbeskrivning](#kundbeskrivning)
 >#### • [Mockup](#mockup)
->####
 
 
 ####<a name="om_skolan"></a>Om Skolan
@@ -23,5 +23,8 @@
 Idag tvingas Hakkas skolans hemsida ligga på kommunens domän. Det kan finnas många anledningar till varför detta skett. Det troligaste är att skolan själva inte har tillgång till en webbutvecklare, och tvingas därför vända sig till kommunen, som erbjuder hjälp att designa sin sida, i utbyte att deras skola ligger på kommunens domän.
 
 Hur än det kommer sig att skolan ligger på kommunens hemsida så kvarstår problemet fortfarande. Sidorna är både svårtillgängliga och har ingen röd tråd i deras design och upplägg. Det värsta av allt är sidorna även tvingas ligga på kommunens domän, vilket då inte bara limiterar deras design val att tvingas följa kommunens egna, men även limiterar skolan från att själva göra ändringar i t.ex. scheman, bifogade filer och skolans innehållsförteckning.
+
+####<a name="kundbeskrivning"></a>Kundbeskrivning
+
 
 ####<a name="mockup"></a>Mockup
