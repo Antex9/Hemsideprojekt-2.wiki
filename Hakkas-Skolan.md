@@ -4,10 +4,10 @@
 
 ###**Table of Contents**
 ___
-    #### • [Om Skolan](#om_skolan)
-    #### • [Skolans Webb-baserade läge](#skolans_lage)
-    #### • [Kundbeskrivning](#kundbeskrivning)
-    #### • [Mockup](#mockup)
+>#### • [Om Skolan](#om_skolan)
+>#### • [Skolans Webb-baserade läge](#skolans_lage)
+>#### • [Kundbeskrivning](#kundbeskrivning)
+>#### • [Mockup](#mockup)
 
 #<a name="block"></a>
 ###<a name="om_skolan"></a>En Skola för alla
