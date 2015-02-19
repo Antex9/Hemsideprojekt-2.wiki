@@ -10,9 +10,7 @@
 >#### • [Mockup](#mockup)
 
 
-####<a name="om_skolan"></a>Om Skolan
-
-###En Skola för alla 
+###<a name="om_skolan"></a>En Skola för alla
 
 > En skola för alla betyder en skola där alla barn och ungdomar blir sedda och bemötta, där alla barns och ungdomars erfarenheter får utrymme och där alla barn och ungdomar får en undervisning som tillgodoser deras behov och möter deras intressen. Miljö, kvalitet och kultur skall genomsyra all vår verksamhet. 
 
