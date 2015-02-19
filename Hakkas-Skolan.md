@@ -1,14 +1,13 @@
 #**Welcome to Hakkas Skolan!**
-___
-___
+
 ![Bild på skolan](http://www.gellivare.se/ImageVault/PublishedMedia/a7leehds0k3gjs2p9dtu/jesp_02.jpg)
 
 ###**Table of Contents**
-
->#### • [Om Skolan](#om_skolan)
->#### • [Skolans Webb-baserade läge](#skolans_lage)
->#### • [Kundbeskrivning](#kundbeskrivning)
->#### • [Mockup](#mockup)
+___
+    #### • [Om Skolan](#om_skolan)
+    #### • [Skolans Webb-baserade läge](#skolans_lage)
+    #### • [Kundbeskrivning](#kundbeskrivning)
+    #### • [Mockup](#mockup)
 
 #<a name="block"></a>
 ###<a name="om_skolan"></a>En Skola för alla
