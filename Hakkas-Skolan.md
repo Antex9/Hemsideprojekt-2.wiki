@@ -5,7 +5,7 @@
 >#### [Om Skolan](#om_skolan)
 >#### Skolans Webb-baserade läge
 >#### 
- 
+< 
  
 > <a name="om_skolan"></a>En skola för alla 
 
