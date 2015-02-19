@@ -1,5 +1,6 @@
-##**Welcome to Hakkas Skolan 
-[Bild på skolan](http://www.gellivare.se/ImageVault/PublishedMedia/a7leehds0k3gjs2p9dtu/jesp_02.jpg)!**
+##**Welcome to Hakkas Skolan!**
+
+[Bild på skolan](http://www.gellivare.se/ImageVault/PublishedMedia/a7leehds0k3gjs2p9dtu/jesp_02.jpg)
 
 ###**Table of Contents**
 
