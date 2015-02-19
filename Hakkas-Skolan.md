@@ -5,9 +5,9 @@
 >#### [Om Skolan](#om_skolan)
 >#### Skolans Webb-baserade läge
 >#### 
- 
-  
-> <a name="om_skolan"></a>En skola för alla 
+
+
+<a name="om_skolan"></a>En skola för alla 
 
 > En skola för alla betyder en skola där alla barn och ungdomar blir sedda och bemötta, där alla barns och ungdomars erfarenheter får utrymme och där alla barn och ungdomar får en undervisning som tillgodoser deras behov och möter deras intressen. Miljö, kvalitet och kultur skall genomsyra all vår verksamhet. 
 
