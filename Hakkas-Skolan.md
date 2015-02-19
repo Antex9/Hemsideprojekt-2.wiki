@@ -9,7 +9,7 @@
 >#### • [Kundbeskrivning](#kundbeskrivning)
 >#### • [Mockup](#mockup)
 
- 
+
 ####<a name="om_skolan"></a>Om Skolan
 
 ###En Skola för alla
