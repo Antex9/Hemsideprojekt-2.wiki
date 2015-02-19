@@ -7,7 +7,9 @@ ___
 >#### • [Om Skolan](#om_skolan)
 >#### • [Skolans Webb-baserade läge](#skolans_lage)
 >#### • [Kundbeskrivning](#kundbeskrivning)
+>#### • [Målgrupp, Personas och Scenarios](#personas)
 >#### • [Mockup](#mockup)
+
 
 #<a name="block"></a>
 ###<a name="om_skolan"></a>En Skola för alla
@@ -32,5 +34,7 @@ Kunderna som kommer använda sig av skolans hemsida kommer främst vara föräld
 Föräldrarna, barnen och eleverna kommer främst använda sidan som ett informations verktyg, medan lärarna kommer använda den för att distribuera informationen. 
 
 #<a name="block"></a>
-###<a name="mockup"></a>Mockup
+###<a name="personas"></a>Målgrupp, Personas och Scenarios
 
+#<a name="block"></a>
+###<a name="mockup"></a>Mockup
