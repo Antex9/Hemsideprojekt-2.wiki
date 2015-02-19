@@ -2,9 +2,9 @@
 
 ###**Table of Contents**
 
->#### [Om Skolan](#om_skolan)
->#### Skolans Webb-baserade läge
->#### Mockup
+>#### • [Om Skolan](#om_skolan)
+>#### • [Skolans Webb-baserade läge](#skolans_läge)
+>#### • [Mockup]
 >####
 
 
@@ -16,4 +16,4 @@
 
 > Hakkas skola är en landsbygdsskola i Gällivare kommun. Den är en 0-9 skola med ca 70 elever och 15 personal (10 pedagogtjänster). Skolan ligger centralt placerad i byn Hakkas, som ligger vid väg E10 ca 5 mil sydost om Gällivare. Badhus, förskola och Folket Hus är ihopbyggda med skolan. Skolträdgård och skolskog finns också alldeles i närheten, likaså fotbollsplan (på vintern hockeyplan), skidspår och en stor skolgård. Detta ger skolan möjlighet till många aktiviteter inom och utom undervisningen.
 
-Skolans Webbbaserade Läge
+####<a name="skolans_läge"></a>Skolans Webb-baserade Läge
