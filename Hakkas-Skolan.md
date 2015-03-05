@@ -36,5 +36,7 @@ Föräldrarna, barnen och eleverna kommer främst använda sidan som ett informa
 #<a name="block"></a>
 ###<a name="personas"></a>Målgrupp, Personas och Scenarios
 
+Maria Svensson är en ensamstående mamma som söker en skola för sina två döttrar. Hon hittar Hakkas skolan via nätet, en kommunal skola som ser hemtrevlig ut. Hon bestämmer sig för att söka upp mer information om skolan och hittar all information hon behöver genom den lätt använda hemsidan.
+
 #<a name="block"></a>
 ###<a name="mockup"></a>Mockup
